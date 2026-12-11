@@ -1,46 +1,31 @@
-## Contributing
+# Contributing
 
-We welcome contributions of all kinds to improve this project! Here's how you can get involved:
+Contributions that improve safety, correctness, documentation, or usability are welcome. For substantial changes, open an issue first to discuss the design and scope.
 
-1. **Fork the Repository**: Start by forking the repository to your GitHub account.
+## Development setup
 
-2. **Clone Your Fork**: Clone the forked repository to your local machine:
+Requirements: Python 3.12 or newer, `uv`, Node.js 22 or newer, pnpm 12, and the Rust stable toolchain with Cargo.
 
-   ```bash
-   git clone <repo_url>
-   cd repo_dir
-   ```
+```bash
+git clone https://github.com/ranajahanzaib/computer-use-step-verifier.git
+cd computer-use-step-verifier
+uv sync --locked
+pnpm install --frozen-lockfile
+```
 
-3. **Create a Branch**: Create a new branch for your feature or bug fix:
+## Before opening a pull request
 
-   ```bash
-   git checkout -b feature-name
-   ```
+Run the checks relevant to the change:
 
-4. **Make Changes**: Make your changes to the codebase. Be sure to follow existing code style and conventions.
+```bash
+make lint
+make typecheck
+make test
+cargo fmt --all -- --check
+cargo test --workspace
+cargo clippy --workspace --all-targets -- -D warnings
+```
 
-5. **Commit Changes**: Commit your changes with a clear and descriptive message:
+Include focused tests for behavior changes. Document security implications and update the README or architecture documentation when public behavior changes. Keep benchmark measurements reproducible and distinguish synthetic fixtures from live OSWorld results.
 
-   ```bash
-   git commit -m "Add detailed description of the changes"
-   ```
-
-6. **Push Changes**: Push your changes to your fork:
-
-   ```bash
-   git push origin feature-name
-   ```
-
-7. **Submit a Pull Request**: Open a pull request from your branch to the main repository's branch. Include a detailed description of your changes and the problem they solve.
-
-8. **Review and Feedback**: Participate in the review process. Make any requested changes, and your contribution will be merged!
-
-### Guidelines
-
-- Ensure your code follows the existing style and conventions.
-- Include tests for any new functionality or bug fixes.
-- Write clear, concise commit messages and pull request descriptions.
-
-### Issues
-
-Feel free to report bugs or suggest enhancements by creating an issue. Be sure to include detailed information about the problem and, if possible, steps to reproduce it.
+Pull requests should describe the user-visible change, its motivation, and the checks performed. Do not include credentials, personal data, or unlicensed benchmark assets.
