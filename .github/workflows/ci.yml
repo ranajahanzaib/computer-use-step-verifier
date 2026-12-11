@@ -6,28 +6,75 @@ on:
   pull_request:
     branches: [main]
 
-jobs:
-  build:
-    runs-on: ubuntu-latest
+permissions:
+  contents: read
 
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  local-verification:
+    runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
 
-      - name: Set up Node.js
-        uses: actions/setup-node@v4
+      - uses: pnpm/action-setup@v4
         with:
-          node-version: 20
+          version: 12.3.4
 
-      # Uncomment and adjust the steps below to match your project's setup
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: pnpm
 
-      # - name: Install dependencies
-      #   run: npm ci
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
 
-      # - name: Lint
-      #   run: npm run lint
+      - uses: astral-sh/setup-uv@v6
+        with:
+          enable-cache: true
 
-      # - name: Run tests
-      #   run: npm test
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          components: clippy, rustfmt
 
-      # - name: Build
-      #   run: npm run build
+      - name: Install locked dependencies
+        run: |
+          uv sync --locked
+          pnpm install --frozen-lockfile
+
+      - name: Check and build dashboard
+        run: |
+          pnpm lint
+          pnpm typecheck
+          pnpm build
+
+      - name: Python lint and type checks
+        run: |
+          make lint
+          make typecheck
+
+      - name: Rust formatting, tests, and lint
+        run: |
+          cargo fmt --all -- --check
+          cargo test --workspace
+          cargo clippy --workspace --all-targets -- -D warnings
+
+      - name: Python and gateway tests
+        run: make test
+
+      - name: Build Python distribution
+        run: make build
+
+      - name: Run deterministic offline fault injection
+        run: make benchmark
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offline-fault-injection-report
+          path: |
+            benchmarks/reports/offline-fault-injection-latest.json
+            benchmarks/reports/offline-fault-injection-latest.csv
+          if-no-files-found: error
