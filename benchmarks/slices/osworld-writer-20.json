@@ -1,0 +1,401 @@
+{
+  "slice_name": "osworld-writer-20",
+  "upstream_repository": "https://github.com/xlang-ai/OSWorld",
+  "upstream_commit": "98c0c7082d428ab7c713446b7e740b9c502374d9",
+  "task_catalog_path": "evaluation_examples/test_all.json",
+  "task_catalog_sha256": "47c54203369bd438abf279f6b9836bffc5aa43de6cbaccdfed546993f3fe9149",
+  "selection_method": "Sort unique IDs from libreoffice_writer lexicographically and select the first 20.",
+  "task_count": 20,
+  "asset_provenance": {
+    "task_definitions": "Fetched from the OSWorld repository at the pinned commit; see per-file SHA-256.",
+    "external_assets": "URLs and destinations are recorded only; this script downloads no task assets.",
+    "license_note": "Repository code and task definitions are covered by OSWorld's Apache-2.0 license. Review each referenced asset's terms separately before use or redistribution; this manifest does not certify third-party asset rights.",
+    "vm_images": "Not downloaded or redistributed by this manifest generator. Obtain through official OSWorld setup and verify their applicable terms."
+  },
+  "tasks": [
+    {
+      "task_id": "0810415c-bde4-4443-9047-d5f70165a697",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/0810415c-bde4-4443-9047-d5f70165a697.json",
+      "task_definition_sha256": "25b48b75bbe896e3b50f5304c831ff8c768ddf6057c4cca2f1901ba1ad6a4e3d",
+      "task_instruction": "Make the line spacing of first two paragraph into double line spacing",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/0810415c-bde4-4443-9047-d5f70165a697/Novels_Intro_Packet.docx",
+            "destination": "/home/user/Desktop/Novels_Intro_Packet.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "0a0faba3-5580-44df-965d-f562a99b291c",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/0a0faba3-5580-44df-965d-f562a99b291c.json",
+      "task_definition_sha256": "8a6dba40b4279df2bcad960c9d2918ff13996185572ee2b6c985a3d9f643bfe8",
+      "task_instruction": "I would like to make the first three words of the sentence left-aligned and the rest right-aligned. I basically want to have some empty space in the middle to add some photos. Assume that every sentence will have at least three words. Could you help me on alignment for me using tabstops?",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/0a0faba3-5580-44df-965d-f562a99b291c/04%20CHIN9505%20EBook%20Purchasing%20info%202021%20Jan.docx",
+            "destination": "/home/user/Desktop/04 CHIN9505 EBook Purchasing info 2021 Jan.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "0b17a146-2934-46c7-8727-73ff6b6483e8",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/0b17a146-2934-46c7-8727-73ff6b6483e8.json",
+      "task_definition_sha256": "4f3be5a89f23c2b1eaf258b0a963bbd28095cd7830db9c3bcce2b0ef95f2f199",
+      "task_instruction": "Help me change the 2 in \"H2O\" to a subscript.",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/0b17a146-2934-46c7-8727-73ff6b6483e8/H2O_Factsheet_WA.docx",
+            "destination": "/home/user/Desktop/H2O_Factsheet_WA.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "0e47de2a-32e0-456c-a366-8c607ef7a9d2",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/0e47de2a-32e0-456c-a366-8c607ef7a9d2.json",
+      "task_definition_sha256": "4395cc3300da919051c2a318f0000db1d5c5de32af616abda99df7a284bed61d",
+      "task_instruction": "Add page number for every page at the bottom left",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/0e47de2a-32e0-456c-a366-8c607ef7a9d2/LibreOffice_Open_Source_Word_Processing.docx",
+            "destination": "/home/user/Desktop/LibreOffice_Open_Source_Word_Processing.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "0e763496-b6bb-4508-a427-fad0b6c3e195",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/0e763496-b6bb-4508-a427-fad0b6c3e195.json",
+      "task_definition_sha256": "2f6a974907368e79518a7379e8d05a0153024f40756c0e2c2e180e54ae3b3818",
+      "task_instruction": "Change the font to \"Times New Roman\" throughout the text.",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/0e763496-b6bb-4508-a427-fad0b6c3e195/Dublin_Zoo_Intro.docx",
+            "destination": "/home/user/Desktop/Dublin_Zoo_Intro.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "3ef2b351-8a84-4ff2-8724-d86eae9b842e",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e.json",
+      "task_definition_sha256": "4a78ade0632e1b3134a6224850243377da8b6b3140214d24742d1ddf4a6fb84b",
+      "task_instruction": "Help me center align the heading in LibreOffice.",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/3ef2b351-8a84-4ff2-8724-d86eae9b842e/Constitution_Template_With_Guidelines.docx",
+            "destination": "/home/user/Desktop/Constitution_Template_With_Guidelines.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "4bcb1253-a636-4df4-8cb0-a35c04dfef31",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/4bcb1253-a636-4df4-8cb0-a35c04dfef31.json",
+      "task_definition_sha256": "d4db8ac40c0080e3a24150bc5cac670f6fe1a99458fe62434c3ce3ad815de0b7",
+      "task_instruction": "Export the current document into PDF, keep the file name",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/4bcb1253-a636-4df4-8cb0-a35c04dfef31/View_Person_Organizational_Summary.docx",
+            "destination": "/home/user/Desktop/View_Person_Organizational_Summary.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "66399b0d-8fda-4618-95c4-bfc6191617e9",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/66399b0d-8fda-4618-95c4-bfc6191617e9.json",
+      "task_definition_sha256": "2c7a0804af650196c71036b6d7f9137230b08d0dd7efa6e084f3f98289c7ad00",
+      "task_instruction": "Could you help me insert a 7(columns)*5(rows) empty table at the point of cursor?",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/66399b0d-8fda-4618-95c4-bfc6191617e9/Table_Of_Work_Effort_Instructions.docx",
+            "destination": "/home/user/Desktop/Table_Of_Work_Effort_Instructions.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "6a33f9b9-0a56-4844-9c3f-96ec3ffb3ba2",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/6a33f9b9-0a56-4844-9c3f-96ec3ffb3ba2.json",
+      "task_definition_sha256": "9137ee28cd3ff57d6fb0d48e361e8726e864b253c620b60221b7a17f6c3b165b",
+      "task_instruction": "I have been editing my document and some words that needed to be rewritten are highlighted in yellow. As I fixed those words, please help me remove all highlight. I want to make sure that there is no highlight word.",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/6a33f9b9-0a56-4844-9c3f-96ec3ffb3ba2/sample-recruitment-phone-script.odt",
+            "destination": "/home/user/Desktop/sample-recruitment-phone-script.odt"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "6ada715d-3aae-4a32-a6a7-429b2e43fb93",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93.json",
+      "task_definition_sha256": "fb97515b966c948319a31022114b5883517c80cd77cebe23e9241d8fc136d312",
+      "task_instruction": "Copy the screenshot 1.png from the desktop to where my cursor is located",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93/Viewing_Your_Class_Schedule_and_Textbooks.docx",
+            "destination": "/home/user/Desktop/Viewing_Your_Class_Schedule_and_Textbooks.docx"
+          },
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/6ada715d-3aae-4a32-a6a7-429b2e43fb93/1.png",
+            "destination": "/home/user/Desktop/1.png"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "6f81754e-285d-4ce0-b59e-af7edb02d108",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/6f81754e-285d-4ce0-b59e-af7edb02d108.json",
+      "task_definition_sha256": "084cc318765a7f1e80b92b5d5fc4fcd6341874a834a6150036b6e815e9c01c14",
+      "task_instruction": "A certain railway company in Hong Kong uses a signaling system to keep track of trains in its railway system. Each line in the docx file represents a train calling at a station from 0600 to 1200 on 2022-09-22, and has the following format: time_HH:MM:SS, train_id, station_id, platform_no.. I want to remove duplicated train ids in order to know how many different trains are running from 0600 to 1200. Could you help me on this? I am doing it manually and it is very inefficient.",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/6f81754e-285d-4ce0-b59e-af7edb02d108/HK_train_record.docx",
+            "destination": "/home/user/Desktop/HK_train_record.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "72b810ef-4156-4d09-8f08-a0cf57e7cefe",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/72b810ef-4156-4d09-8f08-a0cf57e7cefe.json",
+      "task_definition_sha256": "0ccfc3cd89567c19dd5496cacc3eb3d7780d6a91a0c6ec5ac85c42298f3079b7",
+      "task_instruction": "I am peer-reviewing my friend's course outline. I think the last paragraph is redundant so I want to add strike-through on words in the last paragraph. Can you do this for me?",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/72b810ef-4156-4d09-8f08-a0cf57e7cefe/GEOG2169_Course_Outline_2022-23.docx",
+            "destination": "/home/user/Desktop/GEOG2169_Course_Outline_2022-23.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "8472fece-c7dd-4241-8d65-9b3cd1a0b568",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/8472fece-c7dd-4241-8d65-9b3cd1a0b568.json",
+      "task_definition_sha256": "a90b691658f28daa6a04a43721d2f5b3c8f5997fe7cb4177335e408c1c4606fc",
+      "task_instruction": "I am writing a word list for a dyslexic kid. To ease things for him, I want to use red for words start with vowels and blue for those start with non-vowels. Can you do this for me? I'm doing it manually, and it is a pain.",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/8472fece-c7dd-4241-8d65-9b3cd1a0b568/Dolch_Sight_Words_Primer.docx",
+            "destination": "/home/user/Desktop/Dolch_Sight_Words_Primer.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "88fe4b2d-3040-4c70-9a70-546a47764b48",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/88fe4b2d-3040-4c70-9a70-546a47764b48.json",
+      "task_definition_sha256": "910b3453148dc8ff6dce02a55c11886c0ed374abcdc00d3ea8597032fe0443cb",
+      "task_instruction": "I am making a guideline for students of my course and would like to separate each sentence in the the first paragraph to improve readability. Please separate each sentence by creating one empty line space after each of them, as I am having hard time separating them one by one.",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/88fe4b2d-3040-4c70-9a70-546a47764b48/CCCH9003_Tutorial_guidelines.docx",
+            "destination": "/home/user/Desktop/CCCH9003_Tutorial_guidelines.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "936321ce-5236-426a-9a20-e0e3c5dc536f",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/936321ce-5236-426a-9a20-e0e3c5dc536f.json",
+      "task_definition_sha256": "00253e667ea8519ba880a6d601acc730dbb84f9d1fb466d64836a387c6e92585",
+      "task_instruction": "Could you help me convert the text seperated by commas to a table?",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/936321ce-5236-426a-9a20-e0e3c5dc536f/Graphemes_Sound_Letter_Patterns.docx",
+            "destination": "/home/user/Desktop/Graphemes_Sound_Letter_Patterns.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "adf5e2c3-64c7-4644-b7b6-d2f0167927e7",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/adf5e2c3-64c7-4644-b7b6-d2f0167927e7.json",
+      "task_definition_sha256": "29ed30973a11578413f942f48351e1c6e85450ac47bb345c8047e28cd02c686d",
+      "task_instruction": "Help me adding \"Steinberg, F. M., Bearden, M. M., & Keen, C. L. (2003). Cocoa and chocolate flavonoids: Implications for cardiovascular health. Journal of the American Dietetic Association, 103(2), 215-223. doi: 10.1053/jada.2003.50028\" to my reference list, and add a cross reference (using reference number) in the fourth paragraph where I marked \"<add here>\".",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/adf5e2c3-64c7-4644-b7b6-d2f0167927e7/Essay_Writing_English_for_uni.docx",
+            "destination": "/home/user/Desktop/Essay_Writing_English_for_uni.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "b21acd93-60fd-4127-8a43-2f5178f4a830",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/b21acd93-60fd-4127-8a43-2f5178f4a830.json",
+      "task_definition_sha256": "bed2fc55cee47d767ff3e93f948f2800305db3c59debc3852533430cbfc2fef7",
+      "task_instruction": "I have been practicing professional writing lately. Now I am writing essay which requires one paragraph each for introduction, body and conclusion with single-space for introduction, double-space for body then one-and-a-half-space for conclusion. The font size of this essay is 12. Could you help me on this?",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/b21acd93-60fd-4127-8a43-2f5178f4a830/CCHU9045_Course_Outline_2019-20.docx",
+            "destination": "/home/user/Desktop/CCHU9045_Course_Outline_2019-20.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "bb8ccc78-479f-4a2f-a71e-d565e439436b",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/bb8ccc78-479f-4a2f-a71e-d565e439436b.json",
+      "task_definition_sha256": "b3e6f457b1bd0ecd638215fef100e251618de4cbce965040f20410a501720eae",
+      "task_instruction": "Share this document with my team and let us edit it together in real-time.",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/bb8ccc78-479f-4a2f-a71e-d565e439436b/The%20Wonders%20of%20Our%20Solar%20System.docx",
+            "destination": "/home/user/Desktop/The Wonders of Our Solar System.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "d53ff5ee-3b1a-431e-b2be-30ed2673079b",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/d53ff5ee-3b1a-431e-b2be-30ed2673079b.json",
+      "task_definition_sha256": "50cebf79a1c2abcc63cdc4da51a4ff1cf31d0e86ae204c34327230f4b481f9a0",
+      "task_instruction": "I am currently engaged in text processing and require assistance in converting all uppercase text to lowercase within my document. This precision is critical for maintaining a uniform and polished presentation. Could you help me on this?",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/d53ff5ee-3b1a-431e-b2be-30ed2673079b/presentation_instruction_2023_Feb.docx",
+            "destination": "/home/user/Desktop/presentation_instruction_2023_Feb.docx"
+          }
+        ]
+      }
+    },
+    {
+      "task_id": "e246f6d8-78d7-44ac-b668-fcf47946cb50",
+      "task_definition_path": "evaluation_examples/examples/libreoffice_writer/e246f6d8-78d7-44ac-b668-fcf47946cb50.json",
+      "task_definition_sha256": "700af6c12e3814d3ce20e5efb79cf439cff1abc853ccb64e80ed00f40add1e15",
+      "task_instruction": "I found Italic font very hard to discern from the normal text for me, as it is also dark black with the same size. Current font size is 12 and I want to change the font size of italicized words to 14 to make it more discernible. Can you help me on this?",
+      "application": "LibreOffice Writer",
+      "environment_requirements": {
+        "snapshot": "libreoffice_writer",
+        "related_apps": [
+          "libreoffice_writer"
+        ],
+        "external_assets": [
+          {
+            "url": "https://huggingface.co/datasets/xlangai/ubuntu_osworld_file_cache/resolve/main/libreoffice_writer/e246f6d8-78d7-44ac-b668-fcf47946cb50/Y22-2119-assign4.docx",
+            "destination": "/home/user/Desktop/Y22-2119-assign4.docx"
+          }
+        ]
+      }
+    }
+  ]
+}
