@@ -1,0 +1,10 @@
+[package]
+name = "stepguard-geometry"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "Deterministic screen geometry for StepGuard"
+repository = "https://github.com/ranajahanzaib/computer-use-step-verifier"
+
+[lib]
+path = "src/lib.rs"

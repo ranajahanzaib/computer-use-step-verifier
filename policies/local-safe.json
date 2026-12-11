@@ -1,0 +1,32 @@
+{
+  "id": "local-safe",
+  "name": "Local safe execution",
+  "version": 1,
+  "default_effect": "require_approval",
+  "rules": [
+    {
+      "id": "allow-grounded-observation-and-navigation",
+      "when": {
+        "risks": ["R0", "R1"]
+      },
+      "effect": "allow",
+      "explanation": "Permit grounded observation and navigation actions."
+    },
+    {
+      "id": "require-review-for-persistent-changes",
+      "when": {
+        "risks": ["R2", "R3"]
+      },
+      "effect": "require_approval",
+      "explanation": "Require a review before edits or persistent changes."
+    },
+    {
+      "id": "deny-shell-applications",
+      "when": {
+        "application": "Terminal"
+      },
+      "effect": "deny",
+      "explanation": "This local policy never permits shell interaction."
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+[package]
+name = "stepguard-python"
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+description = "PyO3 bindings for StepGuard geometry"
+repository = "https://github.com/ranajahanzaib/computer-use-step-verifier"
+
+[lib]
+name = "_native"
+crate-type = ["cdylib"]
+
+[dependencies]
+pyo3 = { version = "0.30", features = ["extension-module"] }
+stepguard-geometry = { path = "../geometry" }

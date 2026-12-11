@@ -1,0 +1,3 @@
+[workspace]
+members = ["crates/geometry", "crates/python-bindings"]
+resolver = "3"

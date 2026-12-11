@@ -1,0 +1,54 @@
+[project]
+name = "stepguard"
+version = "0.1.0"
+description = "Local-first verification and evidence gateway for computer-use actions"
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: OS Independent",
+  "Programming Language :: Python :: 3.12",
+  "Programming Language :: Rust",
+  "Topic :: Security",
+]
+urls = { Repository = "https://github.com/ranajahanzaib/computer-use-step-verifier", Issues = "https://github.com/ranajahanzaib/computer-use-step-verifier/issues" }
+dependencies = [
+  "fastapi",
+  "uvicorn",
+  "pydantic",
+  "typer",
+  "rich",
+]
+
+[dependency-groups]
+dev = ["mypy", "ruff"]
+
+[project.scripts]
+stepguard = "stepguard.cli:app"
+
+[tool.uv]
+package = true
+
+[tool.mypy]
+strict = true
+python_version = "3.12"
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "UP", "B"]
+
+[build-system]
+requires = ["maturin>=1.9.4,<2"]
+build-backend = "maturin"
+
+[tool.maturin]
+manifest-path = "crates/python-bindings/Cargo.toml"
+python-source = "packages/python-sdk"
+module-name = "stepguard._native"
+features = ["pyo3/extension-module"]
+include = ["apps/dashboard/dist/**/*"]
