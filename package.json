@@ -1,0 +1,11 @@
+{
+  "name": "stepguard-workspace",
+  "private": true,
+  "packageManager": "pnpm@12.3.4",
+  "scripts": {
+    "build": "pnpm --filter @stepguard/dashboard build",
+    "dev": "pnpm --filter @stepguard/dashboard dev",
+    "lint": "pnpm --filter @stepguard/dashboard lint",
+    "typecheck": "pnpm --filter @stepguard/dashboard typecheck"
+  }
+}
